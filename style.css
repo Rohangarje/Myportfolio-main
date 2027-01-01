@@ -778,4 +778,22 @@ footer {
   .cert-lightbox-next { right: 6px; }
 }
 
+@media (max-width: 480px) {
+  .container { padding-left: 16px; padding-right: 16px; }
+  .section { padding: 72px 0; }
+  .hero-image-outer { width: 200px; height: 200px; }
+  .hero-name { font-size: 2.5rem; }
+  .exp-card,
+  .project-card,
+  .skill-group,
+  .edu-card,
+  .ach-card { padding: 22px 20px; }
+  .timeline { padding-left: 24px; }
+  .timeline-item::before { left: -20px; }
+  .project-card-top { align-items: center; }
+  .project-link-btn { white-space: normal; text-align: center; }
+  .footer-links { gap: 12px 18px; }
+  #btt { right: 16px; bottom: 16px; }
+}
+
 
